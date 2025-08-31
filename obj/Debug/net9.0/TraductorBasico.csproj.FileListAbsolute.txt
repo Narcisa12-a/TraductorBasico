@@ -1,0 +1,14 @@
+C:\Users\arrea\TraductorBasico\bin\Debug\net9.0\TraductorBasico.exe
+C:\Users\arrea\TraductorBasico\bin\Debug\net9.0\TraductorBasico.deps.json
+C:\Users\arrea\TraductorBasico\bin\Debug\net9.0\TraductorBasico.runtimeconfig.json
+C:\Users\arrea\TraductorBasico\bin\Debug\net9.0\TraductorBasico.dll
+C:\Users\arrea\TraductorBasico\bin\Debug\net9.0\TraductorBasico.pdb
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.AssemblyInfoInputs.cache
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.AssemblyInfo.cs
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.csproj.CoreCompileInputs.cache
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.dll
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\refint\TraductorBasico.dll
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.pdb
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\TraductorBasico.genruntimeconfig.cache
+C:\Users\arrea\TraductorBasico\obj\Debug\net9.0\ref\TraductorBasico.dll
